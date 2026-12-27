@@ -74,7 +74,7 @@ export default function Home() {
           </p>
           </div>
           <figure className="hero-photo">
-            <Image src="/gene-roth.jpg" alt="Gene Roth" width={720} height={900} priority />
+            <Image src="/gene-roth.jpg" alt="Gene Roth" width={640} height={640} priority />
             <figcaption>
               <strong>Gene Roth, Principal</strong>
               Former Director, National External Operations, Policy &amp; Compliance Programs, FAA Office of

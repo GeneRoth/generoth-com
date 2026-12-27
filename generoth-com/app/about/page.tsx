@@ -23,7 +23,7 @@ export default function AboutPage() {
 
         {/* <!-- REVIEW --> bio drafted from the brief */}
         <div className="prose about-body">
-          <Image src="/gene-roth.jpg" alt="Gene Roth" width={720} height={900} className="about-photo" />
+          <Image src="/gene-roth.jpg" alt="Gene Roth" width={640} height={640} className="about-photo" />
           <p>
             Gene Roth is the principal of Gene Roth Advisory, LLC, an Atlanta-based practice that advises
             airports, transit agencies, state DOTs, UCP partners, and DBE/ACDBE firms on civil rights program
