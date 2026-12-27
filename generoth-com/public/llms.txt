@@ -1,30 +1,27 @@
 # Gene Roth Advisory, LLC
 
-> AI-assisted compliance advisory for airports, DBEs/ACDBEs, consultants, and concession and construction primes, led by a former FAA compliance director.
+> Practical guidance for public agencies, DBE/ACDBE firms, businesses, and associations on civil rights programs and day-to-day operations, from a former FAA civil rights director.
 
-Gene Roth Advisory, LLC is an Atlanta-based regulatory compliance and advisory firm founded by a former FAA Director of National External Operations, Policy and Compliance Programs. The site is a single page; the links below point to its main sections and resources.
+Gene Roth Advisory, LLC is an Atlanta-based practice advising on DBE (49 CFR Part 26) and ACDBE (49 CFR Part 23) programs, Title VI (49 CFR Part 21), and ADA and Section 504 compliance (49 CFR Parts 27, 37, and 38), with business development and operations support for small firms, nonprofits, and associations. Engagements end with a program the client's staff can run; where a task repeats, a tool is built to handle it. The firm is independent and not affiliated with the FAA or USDOT.
 
-## Services
+## Audiences
 
-- [Advisory & Consulting](https://generoth.com/#services): fractional chief of staff, business development, DBE/ACDBE program advisory, Title VI and ADA / Section 504 compliance programs, and regulatory program design.
-- [AI-Powered Compliance Tools](https://generoth.com/#services): compliance audit agents, a RAG-based DBE/ACDBE narrative builder, certification deadline and IFR recertification tracking, and regulatory change detection.
-- [Data & Analytics](https://generoth.com/#services): airport operational performance, airline passenger experience, environmental compliance, and certification-rate analytics built on federal datasets (7M+ BTS flight records).
-- [AI & Technology Services](https://generoth.com/#services): custom compliance SaaS, agentic AI workflow design, RAG system architecture, and LLM integration.
+- [Public agencies](https://generoth.com/public-agencies): DBE and ACDBE program plans, goal setting, certification and reevaluation support, and small business elements for airports, transit agencies, and state DOTs, plus airport concessions and transit vehicle procurements.
+- [DBE/ACDBE firms](https://generoth.com/dbe-firms): interview-based Personal Narrative drafting with owner review, certification and interstate advisory support, and help organizing the facts when a program concern affects a business. Gene Roth Advisory does not provide accounting services.
+- [Title VI and ADA/504](https://generoth.com/title-vi-ada): Title VI and ADA/Section 504 program support for airports, transit agencies, state DOTs, and local public agencies, including program documents, policy review, monitoring, training, outreach, and self-evaluation and transition-plan documentation.
+- [Associations and nonprofits](https://generoth.com/associations): member education, webinars, practical guidance, program development, facilitation, and executive support.
+- [Operations support](https://generoth.com/operations-support): operational priorities, coordination, project management, processes, and follow-through for small firms, DBE/ACDBE firms, nonprofits, and associations, with business development as a supporting service.
 
-## Portfolio
+## Practice
 
-- [Live AI tools](https://generoth.com/#portfolio): eight production compliance and analytics tools built on federal data.
-
-## Key expertise
-
-DBE certification, ACDBE certification, 49 CFR Part 26, 49 CFR Part 23, Title VI compliance, ADA / Section 504 accessibility, FAA airport compliance, AI compliance tools, and RAG systems.
+- [Services](https://generoth.com/services): an overview of all practice areas, plus training and speaking.
+- [Projects](https://generoth.com/projects): compliance tools, transportation data dashboards, and technical work, each labeled by type and data source.
+- [Insights](https://generoth.com/insights): analysis of civil rights programs, transportation policy, business development, and organizational leadership. RSS at https://generoth.com/feed.xml.
+- [Resources](https://generoth.com/resources): the final rule, the interim final rule, DOT guidance, and eCFR links.
+- [About](https://generoth.com/about): Gene Roth, former Director of National External Operations, Policy & Compliance Programs, FAA Office of Civil Rights.
 
 ## Contact
 
 - [Email](mailto:gene@generoth.com): gene@generoth.com
-- [LinkedIn](https://linkedin.com/in/generoth): professional profile
-
-## Resources
-
-- [Homepage](https://generoth.com/): full site
+- [LinkedIn](https://www.linkedin.com/in/generoth/): professional profile
 - [Sitemap](https://generoth.com/sitemap.xml): all indexed URLs
